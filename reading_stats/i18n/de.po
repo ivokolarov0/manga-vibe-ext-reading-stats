@@ -1,0 +1,192 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Reading stats\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Adds a Reading stats page (admins also see everyone's)"
+msgstr "Fügt eine Seite „Lesestatistik“ hinzu (Admins sehen auch die aller anderen)"
+
+msgid "All time"
+msgstr "Insgesamt"
+
+msgid "Authors"
+msgstr "Autoren"
+
+msgid "Busiest month"
+msgstr "Lesereichster Monat"
+
+msgid "Chapters and volumes"
+msgstr "Kapitel und Bände"
+
+msgid "Clear my stats"
+msgstr "Meine Statistik löschen"
+
+msgid "Clear stats"
+msgstr "Statistik löschen"
+
+msgid "Clear your reading stats?"
+msgstr "Ihre Lesestatistik löschen?"
+
+msgid "Clear…"
+msgstr "Löschen…"
+
+msgid "Counted since {date}. Reading before that isn't known."
+msgstr "Gezählt seit {date}. Was davor gelesen wurde, ist nicht bekannt."
+
+msgid "Current streak: {n} day"
+msgid_plural "Current streak: {n} days"
+msgstr[0] "Aktuelle Serie: {n} Tag"
+msgstr[1] "Aktuelle Serie: {n} Tage"
+
+msgid "Days with reading"
+msgstr "Tage mit Lesen"
+
+msgid "Every day"
+msgstr "Jeder Tag"
+
+msgid "Everyone together"
+msgstr "Alle zusammen"
+
+msgid "Everything counted for you so far is removed. Counting goes on from now."
+msgstr "Alles, was bisher für Sie gezählt wurde, wird entfernt. Ab jetzt wird weiter gezählt."
+
+msgid "Finished {n} series"
+msgid_plural "Finished {n} series"
+msgstr[0] "{n} Serie beendet"
+msgstr[1] "{n} Serien beendet"
+
+msgid "Genres"
+msgstr "Genres"
+
+msgid "How much you read: time, pages, chapters and volumes by day, week, month and year, a calendar, streaks, your most read series, genres and authors, and a year in review. Counts from when it's switched on."
+msgstr "Wie viel Sie lesen: Zeit, Seiten, Kapitel und Bände nach Tag, Woche, Monat und Jahr, ein Kalender, Serien von Lesetagen, Ihre meistgelesenen Serien, Genres und Autoren und ein Jahresrückblick. Zählt ab dem Einschalten."
+
+msgid "Keeps when and how much each person reads in MangaVibe's database; connects to nothing"
+msgstr "Speichert, wann und wie viel jede Person liest, in der Datenbank von MangaVibe; verbindet sich mit nichts"
+
+msgid "Less"
+msgstr "Weniger"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "Longest: {n} day"
+msgid_plural "Longest: {n} days"
+msgstr[0] "Längste: {n} Tag"
+msgstr[1] "Längste: {n} Tage"
+
+msgid "Mine"
+msgstr "Meine"
+
+msgid "More"
+msgstr "Mehr"
+
+msgid "Most read"
+msgstr "Meistgelesen"
+
+msgid "Nothing counted yet. Stats count what's read from when this plugin was switched on; reading before that isn't known."
+msgstr "Noch nichts gezählt. Die Statistik zählt, was ab dem Einschalten dieses Plugins gelesen wird; was davor gelesen wurde, ist nicht bekannt."
+
+msgid "Nothing yet."
+msgstr "Noch nichts."
+
+msgid "Only an admin can see other people's stats"
+msgstr "Nur ein Admin kann die Statistik anderer sehen"
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "Reading on {n} day in the last year"
+msgid_plural "Reading on {n} days in the last year"
+msgstr[0] "Gelesen an {n} Tag im letzten Jahr"
+msgstr[1] "Gelesen an {n} Tagen im letzten Jahr"
+
+msgid "Reading stats"
+msgstr "Lesestatistik"
+
+msgid "Reading stats: time, pages and chapters by day, week, month and year, streaks and your most read"
+msgstr "Lesestatistik: Zeit, Seiten und Kapitel nach Tag, Woche, Monat und Jahr, Lesesträhnen und Ihr Meistgelesenes"
+
+msgid "Removes everything counted for you so far. Counting goes on from now."
+msgstr "Entfernt alles, was bisher für Sie gezählt wurde. Ab jetzt wird weiter gezählt."
+
+msgid "Series"
+msgstr "Serien"
+
+msgid "Started {n} series"
+msgid_plural "Started {n} series"
+msgstr[0] "{n} Serie begonnen"
+msgstr[1] "{n} Serien begonnen"
+
+msgid "Stats"
+msgstr "Statistik"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "This month"
+msgstr "Diesen Monat"
+
+msgid "This week"
+msgstr "Diese Woche"
+
+msgid "This year"
+msgstr "Dieses Jahr"
+
+msgid "Time read"
+msgstr "Lesezeit"
+
+msgid "Time read per month"
+msgstr "Lesezeit pro Monat"
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "Top genres"
+msgstr "Top-Genres"
+
+msgid "Try again"
+msgstr "Erneut versuchen"
+
+msgid "user: an account id, or all"
+msgstr "user: eine Konto-ID oder all"
+
+msgid "Whose stats"
+msgstr "Wessen Statistik"
+
+msgid "Year"
+msgstr "Jahr"
+
+msgid "Year in review"
+msgstr "Jahresrückblick"
+
+msgid "Your reading stats were cleared"
+msgstr "Ihre Lesestatistik wurde gelöscht"
+
+msgid "{c} chapters, {v} volumes"
+msgstr "{c} Kapitel, {v} Bände"
+
+msgid "{h} h {m} min"
+msgstr "{h} Std. {m} Min."
+
+msgid "{m} min"
+msgstr "{m} Min."
+
+msgid "{n} chapter"
+msgid_plural "{n} chapters"
+msgstr[0] "{n} Kapitel"
+msgstr[1] "{n} Kapitel"
+
+msgid "{n} page"
+msgid_plural "{n} pages"
+msgstr[0] "{n} Seite"
+msgstr[1] "{n} Seiten"
+
+msgid "{n} volume"
+msgid_plural "{n} volumes"
+msgstr[0] "{n} Band"
+msgstr[1] "{n} Bände"
