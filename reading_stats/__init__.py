@@ -205,7 +205,7 @@ class ReadingStats(Plugin):
     id = "reading-stats"
     category = "library"
     name = "Reading stats"
-    version = "1.0.0"  # a release tagged v<version> is offered as an update (see README)
+    version = "1.0.1"  # a release tagged v<version> is offered as an update (see README)
     repo = "ivokolarov0/manga-vibe-ext-reading-stats"
     description = (
         "How much you read: time, pages, chapters and volumes by day, week, month and year, a "
@@ -234,6 +234,9 @@ class ReadingStats(Plugin):
 
     def on_user_removed(self, ctx: Context, user_id: int, /) -> None:
         store.forget_user(ctx.db, user_id)
+
+    def on_series_merged(self, ctx: Context, series: Series, into: Series, /) -> None:
+        store.merge_series(ctx.db, series.id, into.id)
 
     def on_page_read(self, ctx: Context, event: dict, /) -> None:
         store.record(ctx.db, event)

@@ -83,6 +83,13 @@ def forget_user(db: Session, user_id: int) -> None:
         db.execute(delete(table).where(table.c.user_id == user_id))
 
 
+def merge_series(db: Session, old: int, new: int) -> None:
+    """The series `old` became part of `new` (on_series_merged): its reading is `new`'s. Nothing to do before the
+    plugin first ran. Not committed."""
+    if has_table(db, table.name):
+        db.execute(update(table).where(T.series_id == old).values(series_id=new))
+
+
 def record(db: Session, ev: dict) -> None:
     """One page read (the on_page_read event). Not committed."""
     try:
