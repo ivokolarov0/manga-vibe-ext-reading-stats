@@ -1,6 +1,7 @@
 """Reading stats (#394): sessions from the pages read, and the numbers the Stats page shows."""
 
 from datetime import date, datetime, timedelta, UTC
+from zoneinfo import ZoneInfo
 
 from app.db import SessionLocal
 from app.plugins import manager as plugins
@@ -107,7 +108,9 @@ def test_summary_and_year(client):
         assert s["top"]["series"][0]["id"] == sid and s["top"]["series"][0]["seconds"] == 280
         y = client.get(f"{API}/year", params={"year": s["years"][0], "tz": "Europe/Sofia"}).json()
         assert y["seconds"] >= 240 and y["days"] >= 1 and len(y["months"]) == 12
-        assert [x["id"] for x in y["started"]] == [sid] or y["year"] != datetime.now().year
+        # started three days ago: last year, in the first days of January
+        first = (now - timedelta(days=3)).astimezone(ZoneInfo("Europe/Sofia")).year
+        assert [x["id"] for x in y["started"]] == ([sid] if first == y["year"] else [])
         assert y["busiest_month"]["seconds"] > 0
         # a bad time zone falls back to UTC (a folder of zones too); someone else's stats need an admin
         assert client.get(f"{API}/summary", params={"tz": "Mars/Base"}).status_code == 200
